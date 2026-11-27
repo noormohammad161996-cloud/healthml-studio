@@ -1,0 +1,1 @@
+Synthetic profile/symptoms -> Streamlit form -> preprocessing pipeline -> educational classifier -> non-diagnostic result. Separate path: trusted source -> clinician review -> reference table -> display only. No prescription generated.

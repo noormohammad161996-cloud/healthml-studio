@@ -1,0 +1,49 @@
+column,description
+synthetic_record_id,Synthetic ID; not a real patient identifier.
+age,Synthetic demographic or health-context feature; not a measured clinical value.
+gender,Synthetic demographic or health-context feature; not a measured clinical value.
+blood_pressure_category,Synthetic demographic or health-context feature; not a measured clinical value.
+cholesterol_category,Synthetic demographic or health-context feature; not a measured clinical value.
+medical_history_category,Synthetic demographic or health-context feature; not a measured clinical value.
+symptom_duration_days,Synthetic demographic or health-context feature; not a measured clinical value.
+abdominal_pain,"Synthetic binary symptom indicator (1=yes, 0=no)."
+blurred_vision,"Synthetic binary symptom indicator (1=yes, 0=no)."
+body_ache,"Synthetic binary symptom indicator (1=yes, 0=no)."
+chest_tightness,"Synthetic binary symptom indicator (1=yes, 0=no)."
+chills,"Synthetic binary symptom indicator (1=yes, 0=no)."
+cough,"Synthetic binary symptom indicator (1=yes, 0=no)."
+dehydration_signs,"Synthetic binary symptom indicator (1=yes, 0=no)."
+diarrhea,"Synthetic binary symptom indicator (1=yes, 0=no)."
+dizziness,"Synthetic binary symptom indicator (1=yes, 0=no)."
+dry_skin,"Synthetic binary symptom indicator (1=yes, 0=no)."
+fatigue,"Synthetic binary symptom indicator (1=yes, 0=no)."
+fever,"Synthetic binary symptom indicator (1=yes, 0=no)."
+frequent_urination,"Synthetic binary symptom indicator (1=yes, 0=no)."
+headache,"Synthetic binary symptom indicator (1=yes, 0=no)."
+increased_hunger,"Synthetic binary symptom indicator (1=yes, 0=no)."
+increased_thirst,"Synthetic binary symptom indicator (1=yes, 0=no)."
+itchy_eyes,"Synthetic binary symptom indicator (1=yes, 0=no)."
+joint_pain,"Synthetic binary symptom indicator (1=yes, 0=no)."
+joint_swelling,"Synthetic binary symptom indicator (1=yes, 0=no)."
+light_sensitivity,"Synthetic binary symptom indicator (1=yes, 0=no)."
+lower_abdominal_pain,"Synthetic binary symptom indicator (1=yes, 0=no)."
+mild_fever,"Synthetic binary symptom indicator (1=yes, 0=no)."
+morning_stiffness,"Synthetic binary symptom indicator (1=yes, 0=no)."
+nasal_congestion,"Synthetic binary symptom indicator (1=yes, 0=no)."
+nausea,"Synthetic binary symptom indicator (1=yes, 0=no)."
+painful_urination,"Synthetic binary symptom indicator (1=yes, 0=no)."
+pale_skin,"Synthetic binary symptom indicator (1=yes, 0=no)."
+redness,"Synthetic binary symptom indicator (1=yes, 0=no)."
+reduced_mobility,"Synthetic binary symptom indicator (1=yes, 0=no)."
+runny_nose,"Synthetic binary symptom indicator (1=yes, 0=no)."
+shortness_of_breath,"Synthetic binary symptom indicator (1=yes, 0=no)."
+skin_itching,"Synthetic binary symptom indicator (1=yes, 0=no)."
+skin_rash,"Synthetic binary symptom indicator (1=yes, 0=no)."
+sneezing,"Synthetic binary symptom indicator (1=yes, 0=no)."
+sore_throat,"Synthetic binary symptom indicator (1=yes, 0=no)."
+sound_sensitivity,"Synthetic binary symptom indicator (1=yes, 0=no)."
+vomiting,"Synthetic binary symptom indicator (1=yes, 0=no)."
+watery_eyes,"Synthetic binary symptom indicator (1=yes, 0=no)."
+weakness,"Synthetic binary symptom indicator (1=yes, 0=no)."
+wheezing,"Synthetic binary symptom indicator (1=yes, 0=no)."
+target_condition,Synthetic multi-class target; not a clinical diagnosis.

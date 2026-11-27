@@ -1,0 +1,21 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and private credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local databases
+outputs/users.db
+outputs/users.db-shm
+outputs/users.db-wal
+
+# IDE and editor files
+.vscode/
+
+# Test cache
+.pytest_cache/
