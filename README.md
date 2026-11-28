@@ -1,228 +1,215 @@
-HealthML Studio
-Zidio Internship --- Project 2 | Educational Healthcare Machine-Learning Dashboard
-An interactive educational machine-learning application built with
-Python, Streamlit, Scikit-learn and PostgreSQL. HealthML Studio
-demonstrates a complete workflow for exploring a synthetic
-healthcare-style dataset, evaluating a classification model, generating
-illustrative predictions, and storing account and prediction-history
-data.
-![Live App](https://img.shields.io/badge/Live%20App-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![GitHub](https://img.shields.io/badge/Source-GitHub-181717?logo=github&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-Live application: Open HealthML Studio
-GitHub repository: noormohammad161996-cloud/healthml-studio
-> \[!CAUTION\] **Synthetic data and educational prototype only.** This
-> project uses fictional, artificially generated data. It is not
-> clinically validated and must not be used for diagnosis, treatment,
-> triage, medicine selection, dosage advice, or real patient-care
-> decisions. The model metrics describe performance on a simulated
-> dataset only and do not represent clinical accuracy. Do not enter real
-> patient information or personal sensitive data.
+# HealthML Studio
+### Zidio Internship · Project 2 · Educational Healthcare Machine Learning Dashboard
+
+**HealthML Studio** is an educational machine-learning application developed with Python, Streamlit, Scikit-learn and PostgreSQL. It demonstrates a complete workflow for exploring a synthetic healthcare-style dataset, evaluating a classification model, generating illustrative predictions, and maintaining user and prediction-history records.
+
+[**Launch the live application**](https://healthml-studiogit-b9vfmgl4zmbuaupj4wtudc.streamlit.app) · [**View source code on GitHub**](https://github.com/noormohammad161996-cloud/healthml-studio)
+
+> **Important — educational use only:** All records and target labels in this project are fictional and synthetically generated. The model has not been clinically validated. Its results must not be used for diagnosis, treatment, triage, medicine selection, dosage advice, or any real patient-care decision. The reported metrics measure performance only on this simulated dataset. Do not enter real patient information.
+
 ---
-Project information
-Item                    Details
+
+## Project at a glance
+
+| Project detail | Description |
+|---|---|
+| Project name | HealthML Studio |
+| Programme | Zidio Internship |
+| Project sequence | Project 2 |
+| Project domain | Machine Learning / Data Science |
+| Application type | Interactive web dashboard |
+| Machine-learning task | Multi-class classification |
+| Dataset | Fictional synthetic healthcare-style data |
+| Selected model | Support Vector Machine (SVM) |
+| Database | PostgreSQL (Supabase) |
+| Deployment | Streamlit Community Cloud |
+| Author | Noor Mohammad |
+
+### Live resources
+
+| Resource | Link |
+|---|---|
+| Live application | [HealthML Studio](https://healthml-studiogit-b9vfmgl4zmbuaupj4wtudc.streamlit.app) |
+| GitHub repository | [noormohammad161996-cloud/healthml-studio](https://github.com/noormohammad161996-cloud/healthml-studio) |
+| Streamlit Community Cloud | [share.streamlit.io](https://share.streamlit.io/) |
+| Supabase dashboard | [supabase.com/dashboard](https://supabase.com/dashboard) |
+
 ---
-Project                 HealthML Studio
-Programme               Zidio Internship
-Project sequence        Second internship project
-Project category        Healthcare-style Machine Learning / Data Science
-Application             Streamlit web dashboard
-Machine-learning task   Multi-class classification
-Dataset                 Fictional synthetic dataset
-Selected model          Support Vector Machine (SVM)
-Database                PostgreSQL hosted on Supabase
-Deployment              Streamlit Community Cloud
-Author                  Noor Mohammad
-Live links
-Live application: Launch HealthML
-Studio
-GitHub repository:
-healthml-studio
-Streamlit Community Cloud:
-share.streamlit.io
-Supabase: Supabase Dashboard
-Create an account or sign in to explore the deployed dashboard. Use
-fictional/demo information only.
+
+## 1. Project overview
+
+HealthML Studio is the second project completed as part of the Zidio internship. The application provides an interactive environment to demonstrate how a machine-learning classification workflow can be integrated into a web dashboard.
+
+Users can create an account, explore dataset and model information, submit illustrative input features to a trained model, review the resulting synthetic classification, and access their saved prediction history. The application also includes downloadable PDF reports and administrator-facing views.
+
+The project is intended to demonstrate practical skills in data preparation, model training, evaluation, application development, database integration, and cloud deployment.
+
+## 2. Key capabilities
+
+| Module | Functionality |
+|---|---|
+| Account registration | Create an account using a username, email address and password |
+| Sign-in | Authenticate an existing user |
+| Overview dashboard | Display dataset size, feature count, target classes and model metrics |
+| Model analytics | Review evaluation metrics and visualisations |
+| Prediction Lab | Enter illustrative profile attributes and select synthetic symptoms |
+| Prediction output | Display the model's predicted synthetic class |
+| PDF reporting | Generate a downloadable educational prediction report |
+| Prediction history | Review predictions associated with the signed-in account |
+| CSV export | Download prediction-history data |
+| Dataset Explorer | Explore the synthetic dataset and its structure |
+| Administration | View user and application activity information |
+| PostgreSQL persistence | Store user accounts and prediction-history records |
+
 ---
-1. Project overview
-HealthML Studio is an interactive machine-learning application developed
-as the second project in the Zidio internship. It demonstrates an
-end-to-end educational ML workflow using a fictional healthcare-style
-dataset.
-The application allows users to: - Create an account and sign in. - View
-an overview of dataset and model performance. - Explore model analytics
-and dataset distributions. - Enter an illustrative profile and select
-symptoms in the Prediction Lab. - Generate a synthetic classification
-result. - Download an educational PDF report. - Review saved prediction
-history and export it as CSV. - Access administrator views for user and
-activity management.
-The deployed application uses Supabase PostgreSQL to persist user
-accounts and prediction-history records.
-2. Application screenshots
-The screenshots below are stored in `docs/screenshots/`. Add the two new
-authentication screenshots using the filenames `13_signup_page.png` and
-`14_login_page.png` in that folder.
-Account creation and sign-in
-![HealthML Studio account creation](docs/screenshots/13_signup_page.png)
-The registration page collects a username, email address, password and
-password confirmation.
-![HealthML Studio sign-in page](docs/screenshots/14_login_page.png)
-The sign-in page allows a registered user to access the application.
-The deployed page may display demo administrator information; do not
-treat demo credentials as production credentials.
-Overview dashboard
+
+## 3. Application walkthrough
+
+Screenshots are maintained in [`docs/screenshots/`](docs/screenshots/). The images below use repository-relative paths so GitHub can render them directly.
+
+### 3.1 Overview dashboard
+
 ![HealthML Studio overview dashboard](docs/screenshots/01_overview.png)
-The overview displays 5,000 synthetic records, 46 features, 12 target
-classes and 95.00% held-out synthetic test accuracy. The model
-information panel identifies SVM as the selected algorithm and shows a
-macro F1 score of 94.99% and weighted F1 score of 95.00%.
-Model performance
+
+The overview presents the main dataset indicators and selected model information, including the number of records, input features, target classes, and held-out synthetic test accuracy.
+
+### 3.2 Model performance
+
 ![Model performance](docs/screenshots/02_model_performance.png)
-Dataset exploration and distribution
-![Synthetic target class](docs/screenshots/03_dataset_class_distribution.png)
-![Training and testing dataset](docs/screenshots/04_dataset_split.png)
-The dataset contains 4,000 training records and 1,000 testing records.
-Prediction Lab and prediction output
+
+The dashboard reports the selected Support Vector Machine model and its evaluation metrics on the synthetic test dataset.
+
+### 3.3 Dataset class distribution
+
+![Synthetic target class distribution](docs/screenshots/03_dataset_class_distribution.png)
+
+This visualisation displays the distribution of the 12 simulated target classes.
+
+### 3.4 Training and testing split
+
+![Training and testing dataset split](docs/screenshots/04_dataset_split.png)
+
+The dataset is split into 4,000 training records and 1,000 testing records.
+
+### 3.5 Prediction Lab
+
 ![Prediction Lab input form](docs/screenshots/05_prediction_lab.png)
-![Synthetic prediction](docs/screenshots/06_prediction_output.png)
-The Prediction Lab accepts illustrative inputs such as age, gender,
-blood-pressure category, cholesterol category, medical-history category,
-symptom duration and selected symptoms. Its output is a synthetic model
-classification, not a medical diagnosis.
-PDF report and prediction history
+
+The Prediction Lab accepts illustrative input values such as age, gender, blood-pressure category, cholesterol category, medical-history category, symptom duration and selected symptoms.
+
+### 3.6 Prediction output
+
+![Synthetic prediction output](docs/screenshots/06_prediction_output.png)
+
+The application displays the predicted synthetic class and clearly identifies the result as a model classification rather than a medical diagnosis.
+
+### 3.7 Downloadable PDF report
+
 ![Educational PDF prediction report](docs/screenshots/07_pdf_report.png)
-![Prediction history](docs/screenshots/08_prediction_history.png)
-Users can download an educational PDF report, review saved predictions
-associated with their signed-in account, and export their history as
-CSV. The number of records shown in a screenshot reflects the time it
-was captured.
-Streamlit deployment
-![Streamlit Community Cloud app](docs/screenshots/09_streamlit_cloud_apps.png)
-The application is deployed through Streamlit Community Cloud from the
-GitHub repository's `main` branch, using `app.py` as its entry point.
-Supabase PostgreSQL project
-![Supabase organization](docs/screenshots/10_supabase_projects.png)
-![HealthML Studio Supabase project](docs/screenshots/11_supabase_project_overview.png)
-The Supabase project overview screenshot shows the project as Healthy,
-with Nano compute in the Northeast Asia (Tokyo) region. Database
-passwords and connection strings are intentionally excluded from this
-repository.
-![Supabase database request](docs/screenshots/12_supabase_request_metrics.png)
-The captured request-metrics screenshot showed 66 total requests and a
-100% success rate in the selected last-60-minutes view. These are
-historical, time-specific dashboard readings and will change as the
-project is used.
-> **Screenshot note:** Cloud metrics, database activity, prediction
-> history and usage figures are snapshots. They may differ from current
-> values.
+
+Users can generate an educational PDF containing a summary of the prediction and the submitted synthetic input profile.
+
+### 3.8 Prediction history
+
+![Prediction history dashboard](docs/screenshots/08_prediction_history.png)
+
+Signed-in users can review saved prediction records, download an individual PDF report, and export their history as CSV.
+
+### 3.9 Streamlit deployment
+
+![Streamlit Community Cloud applications](docs/screenshots/09_streamlit_cloud_apps.png)
+
+The application is deployed through Streamlit Community Cloud and connected to the GitHub repository.
+
+### 3.10 Supabase project workspace
+
+![Supabase projects](docs/screenshots/10_supabase_projects.png)
+
+### 3.11 Supabase project overview
+
+![Supabase HealthML Studio project overview](docs/screenshots/11_supabase_project_overview.png)
+
+The Supabase project is used to provide managed PostgreSQL database hosting for the application.
+
+### 3.12 Supabase request metrics
+
+![Supabase request metrics](docs/screenshots/12_supabase_request_metrics.png)
+
+This screenshot records a point-in-time view of database request activity. Dashboard metrics and usage values can change over time.
+
 ---
-3. Main application features
+
+## 4. Dataset summary
+
+The project uses a fictional dataset created for model-development and dashboard demonstration.
+
+| Dataset characteristic | Value |
+|---|---:|
+| Total records | 5,000 |
+| Input features | 46 |
+| Simulated target classes | 12 |
+| Training records | 4,000 |
+| Testing records | 1,000 |
+
+The simulated target labels include categories such as flu-like illness, common cold, migraine-like symptoms, asthma-like symptoms, anemia-like symptoms, dermatitis-like symptoms, UTI-like symptoms, arthritis-like symptoms, hypertension-risk pattern, type-2-diabetes-risk pattern, gastroenteritis-like and allergic-rhinitis.
+
+**Dataset limitation:** These labels are artificial examples. They are not diagnoses, and the dataset does not represent actual patients, clinical prevalence, or validated medical relationships.
+
 ---
-Feature                             Description
+
+## 5. Machine-learning approach and evaluation
+
+The application uses a trained **Support Vector Machine (SVM)** classifier. The selected model was chosen based on validation performance during model development.
+
+| Metric | Reported result |
+|---|---:|
+| Test accuracy | 95.00% |
+| Macro F1 score | 94.99% |
+| Weighted F1 score | 95.00% |
+
+These figures refer only to the held-out synthetic test dataset. They should not be interpreted as clinical accuracy or evidence of real-world medical performance.
+
+The trained model artifact is stored in `models/`, while evaluation output is stored in `outputs/`.
+
 ---
-User registration                   Create an account with username,
-email and password
-User sign-in                        Authenticate an existing account
-Administrator view                  View user-management and
-signup/activity information
-Overview                            Display dataset size, feature
-count, target classes and model
-metrics
-Analytics                           Review model evaluation and
-performance visualisations
-Prediction Lab                      Enter illustrative profile and
-symptom features
-Prediction output                   Display the predicted synthetic
-class with a safety disclaimer
-Prediction history                  Store and display records for the
-signed-in user
-PDF report                          Generate a downloadable educational
-prediction report
-CSV export                          Download prediction history
-Dataset Explorer                    Explore the synthetic dataset
-PostgreSQL persistence              Store account and
-prediction-history records in
-Supabase PostgreSQL
-4. Dataset details
-The project uses a fictional synthetic dataset containing:
-Dataset property             Value
+
+## 6. Technology stack
+
+| Technology | Role in the project |
+|---|---|
+| Python | Main programming language |
+| Streamlit | Interactive web application and dashboard |
+| Pandas | Data loading, transformation and tabular analysis |
+| NumPy | Numerical computing |
+| Scikit-learn | Data preprocessing, model training and evaluation |
+| Support Vector Machine | Selected classification algorithm |
+| Joblib | Model persistence |
+| Matplotlib | Data visualisation |
+| PostgreSQL | Persistent relational database |
+| Supabase | Managed PostgreSQL hosting |
+| Psycopg | Python PostgreSQL database driver |
+| ReportLab | PDF report generation |
+| Git | Version control |
+| GitHub | Source-code repository and collaboration |
+| Streamlit Community Cloud | Application deployment |
+| Ubuntu / WSL | Local development environment |
+| Visual Studio Code | Code editor and development environment |
+
 ---
-Total records                5,000
-Model input features            46
-Simulated target classes        12
-Training records             4,000
-Testing records              1,000
-The target labels are simulated categories such as: - Flu-like illness -
-Common cold - Migraine-like symptoms - Asthma-like symptoms -
-Anemia-like symptoms - Dermatitis-like symptoms - UTI-like symptoms -
-Arthritis-like symptoms - Hypertension-risk pattern -
-Type-2-diabetes-risk pattern - Gastroenteritis-like - Allergic-rhinitis
-These are synthetic labels created for an educational classification
-exercise. They are not clinical labels derived from real patient
-records.
-5. Machine-learning model and evaluation
-The selected algorithm shown in the deployed dashboard is Support
-Vector Machine (SVM). The model was selected using validation
-performance during training.
-Evaluation metric     Result on synthetic test data
----
-Accuracy                                     95.00%
-Macro F1 score                               94.99%
-Weighted F1 score                            95.00%
-These scores describe performance on this project's held-out synthetic
-test dataset only. They do not demonstrate clinical accuracy, medical
-usefulness or real-world healthcare performance.
-The trained model artifact and evaluation output are stored in the
-`models/` and `outputs/` directories.
-6. Technology stack and tools
----
-Area                    Technology / Tool       Purpose
----
-Programming language    Python                  Application and ML
-development
-Web application         Streamlit               Interactive dashboard
-and UI
-Data manipulation       Pandas                  Dataset handling and
-tabular operations
-Numerical computing     NumPy                   Numerical operations
-Machine learning        Scikit-learn            Model training and
-evaluation
-Selected algorithm      Support Vector Machine  Multi-class
-(SVM)                   classification
-Model persistence       Joblib                  Saving and loading the
-trained model
-Visualisation           Matplotlib              Charts and plots
-Database                PostgreSQL              Persistent user and
-prediction data
-Database hosting        Supabase                Managed PostgreSQL
-service
-Database driver         Psycopg                 Python-to-PostgreSQL
-connectivity
-PDF generation          ReportLab               Downloadable prediction
-reports
-Source control          Git                     Version control
-Code hosting            GitHub                  Repository and source
-management
-Deployment              Streamlit Community     Hosting the Streamlit
-Cloud                   app
-Development environment Ubuntu on WSL           Local development
-environment
-IDE                     Visual Studio Code      Code editing and
-project development
-7. High-level architecture
-``` text
+
+## 7. High-level application architecture
+
+```text
                          User / Administrator
                                   |
                                   v
-                       Streamlit Web Application
+                         Streamlit Application
                                   |
              +--------------------+--------------------+
              |                    |                    |
              v                    v                    v
-       Authentication       Prediction Lab       Dashboard /
-             |                    |                Analytics
+       Authentication        Prediction Lab       Dashboard /
+             |                    |                 Analytics
              |                    v
              |             Input preprocessing
              |                    |
@@ -230,25 +217,25 @@ project development
              |             Trained SVM model
              |                    |
              |                    v
-             |          Synthetic class prediction
+             |          Synthetic class output
              |                    |
              |             +------+------+
              |             |             |
              v             v             v
         PostgreSQL     Prediction     PDF report
-        (Supabase)      history      generation
+        (Supabase)      history       generation
              |
              v
      User and prediction records
 ```
-This is a high-level logical view. The Streamlit application loads the
-trained model for inference. PostgreSQL, hosted by Supabase, is used for
-account and prediction-history persistence.
-8. Repository structure
-The main project structure is organised as follows. Some local
-development and migration helper files may also exist in the working
-copy.
-``` text
+
+This diagram represents the application's high-level logical workflow. The Streamlit application loads the trained model for prediction, while Supabase PostgreSQL provides persistent storage for application records.
+
+---
+
+## 8. Repository structure
+
+```text
 healthml-studio/
 ├── app.py
 ├── requirements.txt
@@ -266,20 +253,6 @@ healthml-studio/
 │   ├── data_dictionary.csv
 │   ├── project_plan.md
 │   └── screenshots/
-│       ├── 01_overview.png
-│       ├── 02_model_performance.png
-│       ├── 03_dataset_class_distribution.png
-│       ├── 04_dataset_split.png
-│       ├── 05_prediction_lab.png
-│       ├── 06_prediction_output.png
-│       ├── 07_pdf_report.png
-│       ├── 08_prediction_history.png
-│       ├── 09_streamlit_cloud_apps.png
-│       ├── 10_supabase_projects.png
-│       ├── 11_supabase_project_overview.png
-│       ├── 12_supabase_request_metrics.png
-│       ├── 13_signup_page.png
-│       └── 14_login_page.png
 ├── models/
 │   └── healthcare_condition_model.joblib
 ├── notebooks/
@@ -296,128 +269,153 @@ healthml-studio/
 └── tests/
     └── test_data.py
 ```
-Local-only files such as `.venv/`, `.streamlit/secrets.toml`, `.env` and
-local database files should not be committed. Keep database credentials
-outside source control.
-9. Run the project locally
-Prerequisites
-Python 3.12 or a compatible Python version
-Git
-PostgreSQL database access and a connection URL for
-PostgreSQL-backed authentication and prediction history
-Clone the repository
-``` bash
+
+Local development files such as `.venv/`, `.streamlit/secrets.toml`, `.env`, local database files and temporary backups should remain outside the public repository.
+
+---
+
+## 9. Run locally
+
+### Prerequisites
+
+- Python 3.12 or a compatible Python version
+- Git
+- PostgreSQL connection details for database-backed features
+
+### Step 1 — Clone the repository
+
+```bash
 git clone https://github.com/noormohammad161996-cloud/healthml-studio.git
 cd healthml-studio
 ```
-Create and activate a virtual environment
-Ubuntu / WSL
-``` bash
+
+### Step 2 — Create a virtual environment
+
+**Ubuntu / WSL**
+
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
-Windows PowerShell
-``` powershell
+
+**Windows PowerShell**
+
+```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
-Install dependencies
-``` bash
+
+### Step 3 — Install dependencies
+
+```bash
 pip install -r requirements.txt
 ```
-Configure the database secret
-Create the file `.streamlit/secrets.toml` in the project directory:
-``` toml
+
+### Step 4 — Configure the database secret
+
+Create `.streamlit/secrets.toml` in the project root:
+
+```toml
 DATABASE_URL = "YOUR_POSTGRESQL_CONNECTION_STRING"
 ```
-Use your own Supabase PostgreSQL connection string. Never share the
-connection string, database password or secret values publicly. Ensure
-`.streamlit/secrets.toml` is excluded by `.gitignore`.
-Run Streamlit
-``` bash
+
+Replace the placeholder with your own PostgreSQL connection string. Keep this file private and do not commit it to GitHub.
+
+### Step 5 — Start the application
+
+```bash
 streamlit run app.py
 ```
-Open the local URL printed in the terminal, normally
-`http://localhost:8501`.
-10. Deployment
-The live application is hosted on Streamlit Community Cloud and
-connected to the GitHub repository.
-Deployment setting          Value
+
+Open the local address shown in the terminal, normally `http://localhost:8501`.
+
 ---
-Repository                  `noormohammad161996-cloud/healthml-studio`
-Branch                      `main`
-Main file                   `app.py`
-Hosting                     Streamlit Community Cloud
-Database                    Supabase PostgreSQL
-Required Streamlit secret   `DATABASE_URL`
-To deploy your own copy:
-Fork or clone the GitHub repository.
-Connect your GitHub account to Streamlit Community Cloud.
-Select the repository and `main` branch.
-Set the application entry point to `app.py`.
-Add `DATABASE_URL` in the app's Settings → Secrets section.
-Deploy the application.
-Do not place database passwords or connection strings in source code,
-README files, screenshots or public GitHub commits.
-11. Database and migration
-During development, the application used a local SQLite database. User
-and prediction-history records were migrated to Supabase PostgreSQL. The
-migration verification recorded:
-Migration check        SQLite source   PostgreSQL verified
+
+## 10. Cloud deployment
+
+The application is deployed using **Streamlit Community Cloud** and linked to the GitHub repository.
+
+| Setting | Deployment value |
+|---|---|
+| Repository | `noormohammad161996-cloud/healthml-studio` |
+| Branch | `main` |
+| Application entry point | `app.py` |
+| Hosting platform | Streamlit Community Cloud |
+| Database service | Supabase PostgreSQL |
+| Required secret | `DATABASE_URL` |
+
+To deploy a copy of the project:
+
+1. Fork the GitHub repository.
+2. Connect GitHub to Streamlit Community Cloud.
+3. Select the repository and `main` branch.
+4. Set the main file path to `app.py`.
+5. Add `DATABASE_URL` under the application's **Settings → Secrets**.
+6. Deploy the application.
+
+Never add database passwords, tokens or connection strings to the source code or public repository.
+
 ---
-User records                       2                     2
-Prediction records                 2                     2
-These counts describe the migration verification at that time, not the
-current live database totals. The local SQLite database was retained as
-a backup during migration.
-12. Security, privacy and responsible use
-Keep `.streamlit/secrets.toml` and database credentials private.
-Never commit passwords, connection strings, tokens or local secret
-files.
-Use strong, unique passwords.
-Do not enter real patient data or personally identifiable
-information.
-The dataset and predictions are synthetic and fictional.
-The model has not been clinically validated.
-The app is an educational prototype, not a production healthcare
-system.
-Do not use the app for diagnosis, treatment, triage, medicine
-selection, dosage advice or real patient-care decisions.
-13. Future enhancements
-Possible future improvements include: - Add automated tests for
-authentication, database operations and prediction workflows. - Improve
-role-based access control and administrative audit logging. - Add
-monitoring, logging and deployment observability. - Define database
-backup and recovery procedures. - Improve accessibility and responsive
-design. - Add model versioning and reproducible experiment tracking.
-14. Useful documentation links
-Live HealthML Studio
-application
-GitHub
-repository
-Python documentation
-Streamlit documentation
-Streamlit Community Cloud
-Pandas documentation
-NumPy documentation
-Scikit-learn documentation
-Matplotlib documentation
-PostgreSQL documentation
-Supabase documentation
-Psycopg documentation
-ReportLab
-documentation
-Git documentation
+
+## 11. Database integration
+
+The application uses **PostgreSQL hosted on Supabase** for persistent user-account and prediction-history data.
+
+During development, a local SQLite database was used before the migration to PostgreSQL. A migration verification was performed during the development process. The local SQLite database was retained as a backup while the PostgreSQL integration was being verified.
+
+Database credentials and connection strings are intentionally not included in this repository.
+
 ---
-Author
-Noor Mohammad  
-Zidio Internship --- Project 2: HealthML Studio
-GitHub:
-@noormohammad161996-cloud
-Project repository:
-healthml-studio
-Live project: HealthML
-Studio
+
+## 12. Security and responsible use
+
+- Keep `.streamlit/secrets.toml` and `.env` out of version control.
+- Never publish database passwords, API keys, access tokens or private connection strings.
+- Use strong, unique passwords.
+- Do not submit real patient records or personally identifiable information.
+- Treat all dataset labels and model outputs as synthetic educational examples.
+- Do not use this application to make healthcare or patient-care decisions.
+- This prototype is not a clinically validated or production medical system.
+
 ---
-HealthML Studio is an educational machine-learning project. All
-healthcare-style records and predictions are synthetic and fictional.
+
+## 13. Potential future improvements
+
+- Expand automated tests for authentication, database operations and prediction workflows.
+- Improve role-based access controls and administrative audit trails.
+- Add application monitoring, structured logging and operational alerts.
+- Document database backup and recovery procedures.
+- Improve accessibility and responsive layouts.
+- Add model versioning and experiment tracking.
+
+---
+
+## 14. Technical documentation
+
+- [Python documentation](https://docs.python.org/3/)
+- [Streamlit documentation](https://docs.streamlit.io/)
+- [Pandas documentation](https://pandas.pydata.org/docs/)
+- [NumPy documentation](https://numpy.org/doc/)
+- [Scikit-learn documentation](https://scikit-learn.org/stable/)
+- [Matplotlib documentation](https://matplotlib.org/stable/)
+- [PostgreSQL documentation](https://www.postgresql.org/docs/)
+- [Supabase documentation](https://supabase.com/docs)
+- [Psycopg documentation](https://www.psycopg.org/psycopg3/docs/)
+- [ReportLab documentation](https://www.reportlab.com/docs/reportlab-userguide.pdf)
+- [Git documentation](https://git-scm.com/doc)
+- [Streamlit Community Cloud](https://share.streamlit.io/)
+
+---
+
+## Author
+
+**Noor Mohammad**  
+Zidio Internship · Project 2 — HealthML Studio
+
+- GitHub profile: [github.com/noormohammad161996-cloud](https://github.com/noormohammad161996-cloud)
+- Project repository: [healthml-studio](https://github.com/noormohammad161996-cloud/healthml-studio)
+- Live application: [HealthML Studio](https://healthml-studiogit-b9vfmgl4zmbuaupj4wtudc.streamlit.app)
+
+---
+
+*HealthML Studio is an educational machine-learning project built with fictional synthetic data. It is not intended for clinical or real-world medical use.*
